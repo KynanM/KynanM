@@ -6,10 +6,6 @@ at VIVES University of Applied Sciences in Kortrijk, Belgium.
 I like building things that end up being used. Most of what you'll find here started
 as coursework and then went a little further than the assignment asked for.
 
-**Currently looking for** a bachelor thesis internship in applied AI, from 22 March to
-16 June 2027 — LLM and GenAI applications, machine learning, or data science.
-Based between Ghent and Kortrijk, mobile by car.
-
 ---
 
 ## Selected projects
